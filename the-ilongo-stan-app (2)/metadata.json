@@ -1,0 +1,5 @@
+{
+  "name": "The Ilongo Stan App",
+  "description": "A standalone, offline-first hotel management and database system for Ilongostan Lodges. Focused on secure data entry, financial tracking, and operational reporting for administrators and managers.",
+  "requestFramePermissions": []
+}
